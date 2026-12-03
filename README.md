@@ -14,7 +14,7 @@
 | Concepts | File Systems, Process Management, REST APIs, Markdown |
 
 ## Featured Projects
-- [CSE103 Lab — LAB 3](https://github.com/[ac3073612-stack]/cse103-lab-LAB3)
+- [CSE103 Lab — LAB 3](https://github.com/ac3073612-stack/cse103-lab-LAB3)
   Git workflows, API interaction, and Markdown documentation
 
 ## Currently Working On
