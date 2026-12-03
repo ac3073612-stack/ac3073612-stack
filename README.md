@@ -1,25 +1,25 @@
-# Hi, I am Aditys choudhary!
+# Hi, I'm Aditya Choudhary 👋
+
+B.Tech CSE AIML Student at K.R. Mangalam University.
 
 ## About Me
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–28)
-- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
-- Interested in: AI-ML 
+- Currently learning Computer Science and Artificial Intelligence.
+- Interested in Python, Linux and Web Development.
+- Building projects and improving my programming skills.
 
 ## Technical Skills
 
-| Category | Technologies |
-|------------|-----------------------------------------------------|
-| Languages | Python (Beginner), Bash / Shell Scripting |
-| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
-| Concepts | File Systems, Process Management, REST APIs, Markdown |
+| Skill | Tools |
+|---|---|
+| Programming | Python |
+| Version Control | Git, GitHub |
+| Operating System | Linux |
+| Web Development | HTML, CSS |
+| API | REST API, JSON |
 
-## Featured Projects
-- [CSE103 Lab — LAB 3](https://github.com/ac3073612-stack/cse103-lab-LAB3)
-  Git workflows, API interaction, and Markdown documentation
-
-## Currently Working On
-- Semester 1 lab projects and building daily problem-solving habits
+## Projects
+- [DeveloperPortfolio](https://github.com/ac3073612-stack/DeveloperPortfolio)
 
 ## Connect With Me
-- LinkedIn : www.linkedin.com/in/aditya-choudhary-99932b431
-- Email : ac3073612@gmail.com
+- [GitHub](https://github.com/ac3073612-stack)
+- [LinkedIn](https://www.linkedin.com/in/aditya-choudhary-99932b431/)
